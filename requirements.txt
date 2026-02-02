@@ -1,0 +1,19 @@
+# VoiceSculptor ComfyUI Node Dependencies
+# Core dependencies
+torch>=2.0.0
+transformers>=4.45.0
+numpy>=1.20.0
+soundfile
+scipy>=1.11.0
+
+# For model loading
+accelerate>=0.26.0
+
+# Optional: for advanced voice cloning (CosyVoice2)
+# cosyvoice>=0.1.0
+
+# Optional: for vLLM inference acceleration
+# vllm>=0.5.0
+
+# For xcodec2 codec model
+# xcodec2 @ git+https://github.com/HKUSTAudio/xcodec2.git

@@ -1,0 +1,20 @@
+[project]
+name = "comfyui-voicesculptor"
+description = "ComfyUI custom nodes for VoiceSculptor TTS based on LLaSA model by ASLP Lab"
+version = "1.0.0"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "torch>=2.0.0",
+    "transformers>=4.45.0",
+    "soundfile",
+    "numpy>=1.20.0",
+]
+
+[project.urls]
+Repository = "https://github.com/flybirdxx/ComfyUI-VoiceSculptor"
+
+[tool.comfy]
+PublisherId = "flybirdxx"
+DisplayName = "VoiceSculptor - LLaSA TTS"
+Icon = ""
