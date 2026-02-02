@@ -75,11 +75,6 @@ Text-to-speech with detailed voice control parameters.
 - `top_k`: Top-k sampling
 - `max_tokens`: Maximum generation tokens
 
-### VoiceSculptor VoiceClone (BETA)
-
-Zero-shot voice cloning from reference audio.
-
-**Note:** Full voice cloning requires CosyVoice2 library which has complex dependencies. This is a placeholder implementation.
 
 ## Usage Example
 
@@ -134,7 +129,6 @@ pip install -r requirements.txt
 
 - **VoiceSculptor**: [ASLP Lab](https://github.com/ASLP-lab/VoiceSculptor)
 - **Paper**: [VoiceSculptor: Your Voice, Designed By You](https://arxiv.org/pdf/2601.10629)
-- **ComfyUI-Qwen-TTS**: [flybirdxx](https://github.com/flybirdxx/ComfyUI-Qwen-TTS)
 
 ## License
 
